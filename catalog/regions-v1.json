@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 1,
+  "revision": 2,
   "regions": [
     {
       "schema": 2,
@@ -437,6 +437,578 @@
         }
       ],
       "sha256": "c374b570af8d6d58ab8ef5acd962730cec59d8d54ea34a0d952716abad2a72b4"
+    },
+    {
+      "schema": 2,
+      "id": "fiji",
+      "version": "20261204",
+      "label": "Fiji",
+      "country": "FJ",
+      "countryName": "Fiji",
+      "subdivision": null,
+      "coverage": "country",
+      "coverageNotes": "Fiji offline map through zoom 12. Includes the islands in the download outline.",
+      "bbox": [
+        -180.0,
+        -25.08127,
+        180.0,
+        -9.783321
+      ],
+      "viewBounds": [
+        172.7647,
+        -25.08127,
+        180.0,
+        -9.783321
+      ],
+      "coverageGeometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -180.0,
+                -13.90864
+              ],
+              [
+                -177.3833,
+                -15.91931
+              ],
+              [
+                -177.3628,
+                -15.99002
+              ],
+              [
+                -176.2675,
+                -17.49122
+              ],
+              [
+                -177.0054,
+                -20.9787
+              ],
+              [
+                -179.0882,
+                -24.38196
+              ],
+              [
+                -180.0,
+                -24.21351
+              ],
+              [
+                -180.0,
+                -13.90864
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                180.0,
+                -13.90864
+              ],
+              [
+                180.0,
+                -24.21351
+              ],
+              [
+                174.2779,
+                -25.08127
+              ],
+              [
+                172.7647,
+                -20.0225
+              ],
+              [
+                173.4003,
+                -17.02231
+              ],
+              [
+                173.7205,
+                -13.6383
+              ],
+              [
+                173.7158,
+                -11.40735
+              ],
+              [
+                174.9418,
+                -9.783321
+              ],
+              [
+                177.1852,
+                -10.1119
+              ],
+              [
+                178.2278,
+                -11.53879
+              ],
+              [
+                178.8265,
+                -12.32639
+              ],
+              [
+                180.0,
+                -13.90864
+              ]
+            ]
+          ]
+        ]
+      },
+      "mapMaxZoom": 12,
+      "counts": {
+        "places": 0,
+        "addresses": 0
+      },
+      "capabilities": {
+        "map": true,
+        "search": false,
+        "routing": false
+      },
+      "routing": null,
+      "bytes": 10025061,
+      "installedBytes": 15047862,
+      "parts": [
+        {
+          "name": "fiji-20261204.part00001",
+          "url": "https://github.com/nee00ooo/speedometer-map-packs/releases/download/fiji-20261204/fiji-20261204.part00001",
+          "bytes": 10025061,
+          "sha256": "2e8e4beabffd383d76d9a67a24610d6ae55dfb8a7755f79c9897130d188d818f"
+        }
+      ],
+      "sha256": "2e8e4beabffd383d76d9a67a24610d6ae55dfb8a7755f79c9897130d188d818f"
+    },
+    {
+      "schema": 2,
+      "id": "kiribati",
+      "version": "20261204",
+      "label": "Kiribati",
+      "country": "KI",
+      "countryName": "Kiribati",
+      "subdivision": null,
+      "coverage": "country",
+      "coverageNotes": "Kiribati offline map through zoom 12. Includes the islands in the download outline.",
+      "bbox": [
+        -180.0,
+        -13.83833,
+        180.0,
+        6.472283
+      ],
+      "viewBounds": [
+        167.8684,
+        -3.770672,
+        180.0,
+        5.617103
+      ],
+      "coverageGeometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                -180.0,
+                -3.762181
+              ],
+              [
+                -180.0,
+                -1.58287
+              ],
+              [
+                -179.9196,
+                -1.858383
+              ],
+              [
+                -179.8651,
+                -2.123761
+              ],
+              [
+                -179.8315,
+                -2.393733
+              ],
+              [
+                -179.8198,
+                -2.670861
+              ],
+              [
+                -179.8297,
+                -2.93265
+              ],
+              [
+                -179.862,
+                -3.206936
+              ],
+              [
+                -179.916,
+                -3.474669
+              ],
+              [
+                -179.9966,
+                -3.752028
+              ],
+              [
+                -180.0,
+                -3.762181
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                -160.5898,
+                6.154125
+              ],
+              [
+                -157.6084,
+                6.472283
+              ],
+              [
+                -154.7777,
+                4.161172
+              ],
+              [
+                -153.9157,
+                0.975583
+              ],
+              [
+                -153.4744,
+                -0.954558
+              ],
+              [
+                -147.6108,
+                -7.767803
+              ],
+              [
+                -147.0336,
+                -11.15904
+              ],
+              [
+                -147.9922,
+                -11.97389
+              ],
+              [
+                -151.0575,
+                -13.83833
+              ],
+              [
+                -152.8092,
+                -13.83083
+              ],
+              [
+                -155.0535,
+                -12.48762
+              ],
+              [
+                -155.4397,
+                -11.35969
+              ],
+              [
+                -154.9049,
+                -8.508367
+              ],
+              [
+                -159.2758,
+                -5.800506
+              ],
+              [
+                -175.798,
+                -7.784883
+              ],
+              [
+                -176.1046,
+                -7.641456
+              ],
+              [
+                -177.6431,
+                -3.413958
+              ],
+              [
+                -177.453,
+                -3.014831
+              ],
+              [
+                -177.2846,
+                -2.946928
+              ],
+              [
+                -173.7548,
+                -0.72975
+              ],
+              [
+                -173.143,
+                0.265256
+              ],
+              [
+                -172.8158,
+                0.3999
+              ],
+              [
+                -172.4935,
+                0.494858
+              ],
+              [
+                -172.1498,
+                0.558539
+              ],
+              [
+                -171.7923,
+                0.585878
+              ],
+              [
+                -162.7424,
+                2.293267
+              ],
+              [
+                -162.1873,
+                3.935003
+              ],
+              [
+                -160.5898,
+                6.154125
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                180.0,
+                -3.762181
+              ],
+              [
+                167.8684,
+                -3.770672
+              ],
+              [
+                168.2045,
+                -0.964522
+              ],
+              [
+                168.5602,
+                1.777314
+              ],
+              [
+                170.0787,
+                2.009286
+              ],
+              [
+                170.8327,
+                4.259864
+              ],
+              [
+                175.5072,
+                5.617103
+              ],
+              [
+                175.8179,
+                5.204475
+              ],
+              [
+                180.0,
+                -1.58287
+              ],
+              [
+                180.0,
+                -3.762181
+              ]
+            ]
+          ]
+        ]
+      },
+      "mapMaxZoom": 12,
+      "counts": {
+        "places": 0,
+        "addresses": 0
+      },
+      "capabilities": {
+        "map": true,
+        "search": false,
+        "routing": false
+      },
+      "routing": null,
+      "bytes": 7839818,
+      "installedBytes": 12864620,
+      "parts": [
+        {
+          "name": "kiribati-20261204.part00001",
+          "url": "https://github.com/nee00ooo/speedometer-map-packs/releases/download/kiribati-20261204/kiribati-20261204.part00001",
+          "bytes": 7839818,
+          "sha256": "de1caa64ef69aa7ec0c7893f442d4db71fa70e3633d27014da7e1a5fb1e1b7ec"
+        }
+      ],
+      "sha256": "de1caa64ef69aa7ec0c7893f442d4db71fa70e3633d27014da7e1a5fb1e1b7ec"
+    },
+    {
+      "schema": 2,
+      "id": "new-zealand",
+      "version": "20261204",
+      "label": "New Zealand",
+      "country": "NZ",
+      "countryName": "New Zealand",
+      "subdivision": null,
+      "coverage": "country",
+      "coverageNotes": "New Zealand offline map through zoom 12. Includes the islands in the download outline.",
+      "bbox": [
+        -179.989,
+        -56.75268,
+        179.9999,
+        -28.488
+      ],
+      "viewBounds": [
+        162.096,
+        -56.75268,
+        179.9999,
+        -32.667
+      ],
+      "coverageGeometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                179.9999,
+                -32.667
+              ],
+              [
+                179.9999,
+                -56.75268
+              ],
+              [
+                162.096,
+                -56.75268
+              ],
+              [
+                162.096,
+                -32.667
+              ],
+              [
+                179.9999,
+                -32.667
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                -173.5849,
+                -44.16624
+              ],
+              [
+                -176.2464,
+                -44.78296
+              ],
+              [
+                -179.989,
+                -45.58329
+              ],
+              [
+                -179.978,
+                -28.488
+              ],
+              [
+                -173.8477,
+                -28.48801
+              ],
+              [
+                -173.5849,
+                -44.16624
+              ]
+            ]
+          ]
+        ]
+      },
+      "mapMaxZoom": 12,
+      "counts": {
+        "places": 0,
+        "addresses": 0
+      },
+      "capabilities": {
+        "map": true,
+        "search": false,
+        "routing": false
+      },
+      "routing": null,
+      "bytes": 96960819,
+      "installedBytes": 101976060,
+      "parts": [
+        {
+          "name": "new-zealand-20261204.part00001",
+          "url": "https://github.com/nee00ooo/speedometer-map-packs/releases/download/new-zealand-20261204/new-zealand-20261204.part00001",
+          "bytes": 96960819,
+          "sha256": "fd5f106338478236103295330936de3b3d83a39011f0236ff425265f87e237a9"
+        }
+      ],
+      "sha256": "fd5f106338478236103295330936de3b3d83a39011f0236ff425265f87e237a9"
+    },
+    {
+      "schema": 2,
+      "id": "heard-mcdonald",
+      "version": "20261204",
+      "label": "Heard Island and McDonald Islands",
+      "country": "HM",
+      "countryName": "Heard Island and McDonald Islands",
+      "subdivision": null,
+      "coverage": "country",
+      "coverageNotes": "Heard Island and McDonald Islands offline map through zoom 12. Includes the islands in the download outline.",
+      "bbox": [
+        71.99912,
+        -53.54549,
+        74.45294,
+        -52.66308
+      ],
+      "viewBounds": [
+        71.99912,
+        -53.54549,
+        74.45294,
+        -52.66308
+      ],
+      "coverageGeometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                72.17526,
+                -52.70358
+              ],
+              [
+                74.45294,
+                -52.66308
+              ],
+              [
+                74.38613,
+                -53.54188
+              ],
+              [
+                71.99912,
+                -53.54549
+              ],
+              [
+                72.17526,
+                -52.70358
+              ]
+            ]
+          ]
+        ]
+      },
+      "mapMaxZoom": 12,
+      "counts": {
+        "places": 0,
+        "addresses": 0
+      },
+      "capabilities": {
+        "map": true,
+        "search": false,
+        "routing": false
+      },
+      "routing": null,
+      "bytes": 6575463,
+      "installedBytes": 11597688,
+      "parts": [
+        {
+          "name": "heard-mcdonald-20261204.part00001",
+          "url": "https://github.com/nee00ooo/speedometer-map-packs/releases/download/heard-mcdonald-20261204/heard-mcdonald-20261204.part00001",
+          "bytes": 6575463,
+          "sha256": "7a0480857acd711518a6b5d4d1dad6dce863969c1e759af2888fa9d62b155826"
+        }
+      ],
+      "sha256": "7a0480857acd711518a6b5d4d1dad6dce863969c1e759af2888fa9d62b155826"
     }
   ]
 }
